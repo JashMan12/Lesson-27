@@ -4,3 +4,5 @@ if answer == "yes":
 elif answer == "no":
     print("Shutdown aborted!")
     exit()
+else:
+    print("Sorry, i don't understand")
